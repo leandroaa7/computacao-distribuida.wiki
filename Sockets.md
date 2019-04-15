@@ -1,0 +1,1 @@
+Entendendo sockets [leitura](https://www.caelum.com.br/apostila-java-orientacao-objetos/apendice-sockets/#servidor)
